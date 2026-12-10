@@ -151,6 +151,20 @@ Three cards at the top of block 01. Each row: ✓ є = 1 · ~ частково =
 
 Card header: «X з N» coloured by share (≥0,7 green · ≥0,5 amber · below red) and a segmented bar, one segment per component.
 
+## Позиціонування: перший екран головної (block 01, added 10.12.2026)
+
+Under the «Розклад на складові» cards. The yardstick: does a person from the ICP understand in 5 seconds what is sold, to whom and why to believe it.
+
+| Part | What goes in |
+|---|---|
+| Screenshot | homepage at 1440×900, what is visible without scrolling, taken on the audit day; JPEG ~1100 px wide, embedded in the page, wrapped in a link to the site |
+| Pins (5–7) | on the H1, subheadline, body line, CTA, header contact, hero visual, proof if any. ✓ forest = works · ~ amber = half · ✕ coral = missing or harmful. Placed beside the text, never on top of it |
+| List on the right | the same numbers: mark + the on-screen text quoted in bold + one sentence why |
+| «Чого на екрані немає» | rows with a coral ✕ and a bold label: для кого · результат з цифрою · доказ · вхідний продукт · відмінність. Keep only what is really missing |
+| «Що зробити · приклад тексту» | H1 / Sub / CTA / під кнопкою in the site's language; numbers only from the company's own cases |
+
+Score 1–5 = the «Позиціонування» criterion of block 01; the panel title shows it as «N/5 · N×20%».
+
 ## Bowtie dashboard: stage mapping
 
 | Stage | Score = mean of |

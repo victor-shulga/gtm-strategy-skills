@@ -125,11 +125,11 @@ blank one.
 
 ## Page order (fixed)
 
-1. **Diagnosis header**: H1 «<Company>: головна проблема в <weakest block>»; under it one line
-   «Найслабші блоки: …, N з 5» plus 1–2 sentences of facts; the overall score large and coloured by
+1. **Diagnosis header**: H1 «<Company>: головна проблема в <weakest block>»; under it 3–5 bullets,
+   never a paragraph, ≤ 10 words each: first «Найслабші блоки: X N і Y N з 5», then one fact per bullet; the overall score large and coloured by
    its bucket, with the bucket label as a pill; «prepared from public data only».
-2. **4 verdict tiles**: big text = what it means, caption = the numbers (two strengths, two gaps
-   is typical), then one line «Перший крок: …».
+2. **4 verdict tiles**: big text = what it means, caption = the numbers in one short line of ≤ 10 words
+   (two strengths, two gaps is typical), then one line «Перший крок: …» of ≤ 15 words.
 3. **Bowtie dashboard «GTM-система: де губляться клієнти»**: funnel Формування попиту (SEO, AI,
    LinkedIn, events) → Захоплення попиту (outreach, inbound) → Продажі → knot «Угода» → Утримання →
    Відгуки → Розширення, a donut with % on every stage; under it the foundation as coloured tiles:
@@ -139,7 +139,14 @@ blank one.
 5. **Blocks 01–06.** Every block opens with the answer to its one main question: a panel with the question, a short coloured verdict (Так · Частково · Ні or Не доведено · Не видно ззовні) and 1–2 lines of facts. Questions: 01 Стратегія чітка і допомагає лідогенерації? · 02 Чи є кому виконувати план без фаундера? · 03 Звідки ліди? · 04 Продажі системні? · 05 Клієнти лишаються і купують більше? · 06 Компанія бачить, який канал дає гроші? Block 03 continues with the table «Звідки ліди» (10 channels, see the rubric), then the table «Попит у темах»: buyer searches a month, cost per click and whether the channel has money (see the rubric). Block 01 continues with «Розклад на складові»: Offer (entry product, price, term,
    what the buyer holds, risk reversal, next step), Value Proposition (dream outcome, proof, time to
    result, client effort), ICP (3 components 1–5); each row ✓ / ~ / ✕ in green / amber / red, a
-   «X з N» count and a segmented bar. Every block: H2 = a fact with a number, criteria in a table
+   «X з N» count and a segmented bar. Under the cards, the panel «Позиціонування: перший екран
+   головної · N/5 · %»: a screenshot of the homepage first screen (1440×900, no scroll) with 5–7
+   numbered pins ✓ / ~ / ✕ beside the H1, subheadline, CTA, header contact, hero visual and proof;
+   the same numbers on the right, each a quoted on-screen line in bold plus one sentence why; under it
+   two cards «Чого на екрані немає» (для кого · результат з цифрою · доказ · вхідний продукт ·
+   відмінність) and «Що зробити · приклад тексту» (H1 / Sub / CTA / під кнопкою, in the site's
+   language, numbers only from the company's own cases). Its score is the «Позиціонування» criterion.
+   Every block: H2 = a fact with a number, criteria in a table
    (score · what is visible), mandatory tables where they belong, one «Що зробити» line, a
    «Питання на дзвінок» box.
 6. **Trust track «Довіра до сайту»**: H2 with the 0–100 score, table of 8 criteria (weight · score ·
@@ -162,6 +169,7 @@ blank one.
 - Trust track never changes the overall GTM score.
 - Every "since", "years", "average" has a dated source or is removed.
 - No client names of the author, no em dashes in Ukrainian, decimal comma.
+- Block 01 has the positioning panel with a real screenshot of today's homepage; pins sit beside the text, not on it; every pin has a quote from the screen.
 - The page has `<meta name="viewport">` and does not scroll sideways on a phone.
 
 ## Terms and plain-language output
