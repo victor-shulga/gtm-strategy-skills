@@ -10,7 +10,7 @@ Block score = mean of scored criteria (1 decimal). Overall = mean of all scored 
 |---|---|---|
 | ICP | three components, each 1–5, ICP = their mean (table below) | menu, industry pages, "who it's for" on service pages, cases, review platforms |
 | Positioning | H1 and claim vs 4–6 peers: do the neighbours use the same words; what AI assistants say about the brand | homepages, review platforms, branded AI answers |
-| Offer | entry products, duration, price, how findable; minimum project | service pages, pricing, review platforms |
+| Offer | entry products, duration, price, how findable; minimum project; what a client can buy next (offer ladder below) | service pages, pricing, review platforms |
 | Delivery process | how the buyer's project runs phase by phase and what they hold after each phase (8-point checklist below) | how-we-work, approach, service pages, FAQ, pricing |
 | Lead magnets | what is useful before the first call; for which segment; gated or not; any instant-result tool (calculator, self-assessment) | site crawl, blog, LinkedIn |
 | Case depth | depth, not count (anatomy table below) | cases |
@@ -145,11 +145,23 @@ Three cards at the top of block 01. Each row: ✓ є = 1 · ~ частково =
 
 | Card | Components | What counts as ✓ |
 |---|---|---|
-| Офер (6) | вхідний продукт · ціна · строк · що на руках · зняття ризику · наступний крок | a named first product; a price or range on the site; days or weeks; a list of deliverables; a guarantee or a priced stop point; a visible ladder to the next product |
+| Офер (9) | вхідний продукт · ціна · строк · що на руках · зняття ризику · наступний крок · апсел · хай-тікет офер · логічний ланцюжок | a named first product; a price or range on the site; days or weeks; a list of deliverables; a guarantee or a priced stop point; where the first product leads; a service for a client who already bought; an offer that covers a whole function, monthly or yearly; every step leads to the next one |
 | Value Proposition (4) | бажаний результат · докази · час до результату · зусилля клієнта | the buyer's outcome in their words (tender won, approval, revenue), not the vendor's activity; proof the reader can check (named case with a measured result, linked review); a time to first result; what the client must give, kept small |
 | ICP (3) | цільові ринки · тип компанії · персона | same 1–5 scores as the ICP table; ≥4 green, 3 amber, ≤2 red |
 
 Card header: «X з N» coloured by share (≥0,7 green · ≥0,5 amber · below red) and a segmented bar, one segment per component.
+
+## Сходи оферів (block 01, added 14.12.2026)
+
+Under the «Розклад на складові» cards. One buyer climbs the ladder, and each next service covers a bigger part of their work.
+
+| Part | What goes in |
+|---|---|
+| 4 steps | безкоштовно → лоу-тікет → фронтенд → хай-тікет: name, price, which part of the client's work it covers; ✓ is on the site · ~ partly (no price, no description) · ✕ missing |
+| 3 links | between neighbouring steps: ✓ / ~ / ✕ and one line why it leads further or does not |
+| «Логічні продовження» | one row per service, 3–5 rows: service · what the site offers next ✓ / ~ / ✕ · which service to add |
+
+Rules: read every service page before scoring. Use only public pages, never what was said on a call. Write «немає сервісу для апселу», not «ви не пропонуєте». A strong entry product without an upsell caps the «Офер» criterion at 3. Suggested services go into the last column only, marked as a proposal by its header.
 
 ## Позиціонування: перший екран головної (block 01, added 10.12.2026)
 

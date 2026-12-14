@@ -115,7 +115,7 @@ and number-drift rule in `references/rubric.md`.
 motion studio for CleanTech, anonymised as «Studio X» (company, people, clients, cities, prices and one
 headline figure changed). Overall 3,1 / 5 «Працює нерівно» across 16 scored criteria, 8 marked `?`,
 site trust 57/100. It shows the diagnosis header, the verdict tiles, the bowtie dashboard, the
-«Розклад на складові» cards (Offer 6 · Value Proposition 4 · ICP 3), the delivery-process table, the
+«Розклад на складові» cards (Offer 9 · Value Proposition 4 · ICP 3), the offer ladder, the delivery-process table, the
 case anatomy table, the trust track with its verification path, and a call-questions box under every
 block. Copy its HTML and CSS; the bowtie SVG and the cards are plain markup you fill with your numbers.
 The same page is live at https://vs-express-audit-example.shoulga-v.workers.dev. A blank version for a
@@ -137,9 +137,12 @@ blank one.
    donut; the legend. On phones the funnel becomes a vertical list.
 4. **Bars of the 6 block scores**, H2 «Оцінки 6 блоків: N з 6 нижче 3».
 5. **Blocks 01–06.** Every block opens with the answer to its one main question: a panel with the question, a short coloured verdict (Так · Частково · Ні or Не доведено · Не видно ззовні) and 1–2 lines of facts. Questions: 01 Стратегія чітка і допомагає лідогенерації? · 02 Чи є кому виконувати план без фаундера? · 03 Звідки ліди? · 04 Продажі системні? · 05 Клієнти лишаються і купують більше? · 06 Компанія бачить, який канал дає гроші? Block 03 continues with the table «Звідки ліди» (10 channels, see the rubric), then the table «Попит у темах»: buyer searches a month, cost per click and whether the channel has money (see the rubric). Block 01 continues with «Розклад на складові»: Offer (entry product, price, term,
-   what the buyer holds, risk reversal, next step), Value Proposition (dream outcome, proof, time to
+   what the buyer holds, risk reversal, next step, upsell, high-ticket offer, logical chain), Value Proposition (dream outcome, proof, time to
    result, client effort), ICP (3 components 1–5); each row ✓ / ~ / ✕ in green / amber / red, a
-   «X з N» count and a segmented bar. Under the cards, the panel «Позиціонування: перший екран
+   «X з N» count and a segmented bar. Right under the cards, the panel «Сходи оферів»: 4 steps
+   (free → low-ticket → frontend → high-ticket) coloured ✓ / ~ / ✕, 3 links between them with one line
+   why the step leads or does not lead further, and the table «Логічні продовження» (service · what the
+   site offers next · which service to add). Then the panel «Позиціонування: перший екран
    головної · N/5 · %»: a screenshot of the homepage first screen (1440×900, no scroll) with 5–7
    numbered pins ✓ / ~ / ✕ beside the H1, subheadline, CTA, header contact, hero visual and proof;
    the same numbers on the right, each a quoted on-screen line in bold plus one sentence why; under it
@@ -169,6 +172,8 @@ blank one.
 - Trust track never changes the overall GTM score.
 - Every "since", "years", "average" has a dated source or is removed.
 - No client names of the author, no em dashes in Ukrainian, decimal comma.
+- The offer is scored with its ladder: a strong entry product with no upsell never gets above 3/5.
+- The ladder uses only what the site shows. Write «немає сервісу для апселу», never «ви не пропонуєте»: what a company offers its clients in person is not visible from outside.
 - Block 01 has the positioning panel with a real screenshot of today's homepage; pins sit beside the text, not on it; every pin has a quote from the screen.
 - The page has `<meta name="viewport">` and does not scroll sideways on a phone.
 
