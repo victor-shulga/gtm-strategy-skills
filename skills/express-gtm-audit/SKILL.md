@@ -131,7 +131,7 @@ blank one.
 2. **4 verdict tiles**: big text = what it means, caption = the numbers in one short line of ≤ 10 words
    (two strengths, two gaps is typical), then one line «Перший крок: …» of ≤ 15 words.
 3. **Bowtie dashboard «GTM-система: де губляться клієнти»**: funnel Формування попиту (SEO, AI,
-   LinkedIn, events) → Захоплення попиту (outreach, inbound) → Продажі → knot «Угода» → Утримання →
+   LinkedIn, events only with a stand or a talk; a channel with no person running it ≤ 2) → Захоплення попиту (outreach, inbound) → Продажі → knot «Угода» → Утримання →
    Відгуки → Розширення, a donut with % on every stage; under it the foundation as coloured tiles:
    01 strategy (its 6 criteria + Value Proposition), 02 team, 06 processes, each group with its
    donut; the legend. On phones the funnel becomes a vertical list.

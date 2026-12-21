@@ -188,3 +188,9 @@ Score 1–5 = the «Позиціонування» criterion of block 01; the pa
 | Foundation tiles | 01 strategy criteria + Value Proposition (points ÷ 4 × 5) · 02 team · 06 processes |
 
 % = score ÷ 5 × 100. Bands: 90–100 норма · 80–89 майже норма · 50–79 увага · below 50 проблема · `?` grey.
+
+Rules (21.12.2026):
+- «Події» counts in Формування попиту only with a stand or a talk. Attending without either = networking with buyers already in market → scored under Захоплення попиту as «нетворкінг на виставках».
+- An on-site popup offer is capture, not a formation lead magnet; a formation lead magnet brings people by itself (checklist, calculator, report).
+- Content with ≈0 organic traffic scores at most 2.
+- A channel with no named person running it scores at most 2, note «немає людини».
