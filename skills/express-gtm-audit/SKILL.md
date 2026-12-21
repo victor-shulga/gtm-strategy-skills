@@ -1,6 +1,6 @@
 ---
 name: express-gtm-audit
-description: Express audit of a B2B service company's GTM system from public data only (site, cases, review platforms, LinkedIn, search, AI answers, DNS). Scores 6 blocks of the GTM system (strategy, team, lead generation, sales, account management, processes) on 24 criteria, scale 1-5, «?» for what is not visible from outside; block score = mean of scored criteria. Output is one single-file HTML page in a fixed order - a diagnosis header (which block is the main problem, big coloured score), 4 verdict tiles, a bowtie dashboard of the funnel with a donut per stage over the foundation tiles, then block by block in tables, each ending with a «what to do» line and questions for the call. Use when the user says express audit, експрес-аудит, оціни нашу агенцію ззовні, аудит перед дзвінком, audit this agency from the outside, score our GTM in 6 blocks, or when a course/homework asks for the 6-block self-audit. Not the weighted 23-criteria maturity audit (that is gtm-audit) and not a website UX audit.
+description: Express audit of a B2B service company's GTM system from public data only (site, cases, review platforms, LinkedIn, search, AI answers, DNS). Scores 6 blocks of the GTM system (strategy, team, lead generation, sales, account management, processes) on 25 criteria, scale 1-5, «?» for what is not visible from outside; block score = mean of scored criteria. Output is one single-file HTML page in a fixed order - a diagnosis header (which block is the main problem, big coloured score), 4 verdict tiles, a bowtie dashboard of the funnel with a donut per stage over the foundation tiles, then block by block in tables, each ending with a «what to do» line and questions for the call. Use when the user says express audit, експрес-аудит, оціни нашу агенцію ззовні, аудит перед дзвінком, audit this agency from the outside, score our GTM in 6 blocks, or when a course/homework asks for the 6-block self-audit. Not the weighted 23-criteria maturity audit (that is gtm-audit) and not a website UX audit.
 argument-hint: "[company URL] (+ optional: competitor URLs, target market, anything already known)"
 ---
 
@@ -69,14 +69,14 @@ Dashboard percentages = score ÷ 5 × 100: 90–100% норма · 80–89% ма
 below 50% проблема · grey «?» = not visible. Show the formula next to any
 composite number and say how many criteria were scored ("середнє по 20 критеріях").
 
-## The 6 blocks and 24 criteria
+## The 6 blocks and 25 criteria
 
 Full checklists, tables and sources are in `references/rubric.md`. Read it before scoring.
 
 | # | Block | Criteria |
 |---|---|---|
 | 01 | GTM strategy (foundation) | ICP (3 components) · positioning · offer · delivery process (8-point checklist) · lead magnets · case depth (5 cases × 8 features) |
-| 02 | Team (foundation) | GTM roles · owners of announced markets · `?` sales hiring and development |
+| 02 | Team (foundation) | head and hands per zone · skills for the channels · seniority · hiring |
 | 03 | Lead generation (pipeline) | SEO · AI visibility · LinkedIn and content · events · outreach infrastructure · inbound capture |
 | 04 | Sales (pipeline) | path to the first meeting · buyer materials · `?` first call and proposal |
 | 05 | Account management (pipeline) | retention · reviews and referrals · `?` account expansion |
@@ -88,7 +88,7 @@ only when the user supplies inside evidence (answers, exports, call notes).
 Plus one **separate track, «Довіра до сайту» (site trust), 0–100**: 8 weighted criteria
 (independent ratings 15 · verifiable testimonials 15 · named cases 15 · faces 15 · consistent numbers 15 ·
 legal entity and reachability 10 · certificates and partnerships 10 · pulse 5), score 1–5 each,
-trust = Σ(score ÷ 5 × weight). It never enters the 24-criteria overall. Rubric, verification path
+trust = Σ(score ÷ 5 × weight). It never enters the 25-criteria overall. Rubric, verification path
 and number-drift rule in `references/rubric.md`.
 
 ## Procedure

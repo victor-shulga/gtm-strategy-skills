@@ -56,9 +56,12 @@ would run, even with 30+ cases.
 
 | Criterion | What to check | Where |
 |---|---|---|
-| GTM roles | sales leadership, AE, SDR/BDR, marketing, presales: who is visibly in place | LinkedIn people search by company, About page |
-| Owners of new markets | a named owner per announced market or office | LinkedIn, About, press |
-| `?` Sales hiring and development | only from inside evidence | call |
+| Head and hands per zone | per zone (marketing · sales: closing and lead gen · presales · account management · processes): is there a head who owns the plan and hands who do the work. 1 = all on the founder or zones empty; 5 = every zone has both. Two people with the same head title = no clear head | org chart, LinkedIn people by company (`harvestapi/linkedin-company-employees`, non-engineering functions), About page |
+| Skills for the channels | list the skills the company's real channels need (events → events and partnerships; articles → SEO; announced market US/EU → someone who sold there) and match them to people's experience. 1 = most channels uncovered; 5 = every channel covered | LinkedIn experience, block 03 channels |
+| Seniority | heads separately: years in the function and the same role before at a bigger company. 1 = juniors or no sales experience; 3 = heads 3–5 years; 5 = heads 7+ years with the same role before. Work history only: never put career breaks or non-work jobs of named people on the page | LinkedIn experience |
+| Hiring | GTM joiners in the last 12–18 months (LinkedIn start dates), their level, open sales/marketing vacancies. An opening for an empty zone is a plus. 1 = nobody joins and nothing is open; 5 = experienced people fill the empty zones | LinkedIn start dates, LinkedIn Jobs, DOU, careers page |
+
+Rule (21.12.2026): block 02 has 4 criteria, the express audit has 25. «Owners of new markets» is folded into skills (announced market → someone who sold there); hiring is visible from outside and is scored, not `?`.
 
 ## 03 · Lead generation (pipeline)
 
