@@ -62,7 +62,8 @@ Alternatives: SimilarWeb can stand in for Ahrefs or Semrush; Exa (MCP) can stand
 | 5 | best in class, visibly better than the neighbours |
 | `?` | not visible from outside; not scored, becomes a call question |
 
-Block score = mean of its scored criteria, one decimal. Overall = mean of all scored criteria.
+Block score = mean of its scored criteria, one decimal; block 03 and the two demand stages = mean weighted
+by what the channel can bring on this market (rubric, «Channel weights»). Overall = mean of all scored criteria.
 Overall label (same buckets as the self-assessment tool): below 2 «Системи ще немає» · 2–2,9
 «Тримається на фаундері» (red) · 3–3,9 «Працює нерівно» (amber) · 4+ «Система працює» (green).
 Dashboard percentages = score ÷ 5 × 100: 90–100% норма · 80–89% майже норма · 50–79% увага ·
@@ -130,8 +131,9 @@ blank one.
    its bucket, with the bucket label as a pill; «prepared from public data only».
 2. **4 verdict tiles**: big text = what it means, caption = the numbers in one short line of ≤ 10 words
    (two strengths, two gaps is typical), then one line «Перший крок: …» of ≤ 15 words.
-3. **Bowtie dashboard «GTM-система: де губляться клієнти»**: funnel Формування попиту (SEO, AI,
-   LinkedIn, events only with a stand or a talk; a channel with no person running it ≤ 2) → Захоплення попиту (outreach, inbound) → Продажі → knot «Угода» → Утримання →
+3. **Bowtie dashboard «GTM-система: де губляться клієнти»**: funnel Формування попиту (webinars,
+   LinkedIn, articles, events only with a stand or a talk; a channel with no person running it ≤ 2) → Захоплення попиту (outreach, networking, Google,
+   AI, catalogs, the site form) → Продажі (≤ 40% without a dedicated salesperson) → knot «Угода» → Утримання →
    Відгуки → Розширення, a donut with % on every stage; under it the foundation as coloured tiles:
    01 strategy (its 6 criteria + Value Proposition), 02 team, 06 processes, each group with its
    donut; the legend. On phones the funnel becomes a vertical list.

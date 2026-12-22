@@ -2,7 +2,8 @@
 
 Scale per criterion: 1 absent / brings no buyers · 2 weak · 3 exists, not a system · 4 strong ·
 5 best in class · `?` not visible from outside (not scored, becomes a call question).
-Block score = mean of scored criteria (1 decimal). Overall = mean of all scored criteria.
+Block score = mean of scored criteria (1 decimal); block 03 = weighted mean (see «Channel weights» below).
+Overall = mean of all scored criteria, block 03 entering with its weighted mean.
 
 ## 01 · GTM strategy (foundation)
 
@@ -82,7 +83,7 @@ Rule (21.12.2026): block 02 has 4 criteria, the express audit has 25. «Owners o
 
 | Criterion | What to check | Where |
 |---|---|---|
-| Path to the first meeting | every CTA → where it lands → calendar or form → promised response time; does the calendar work | site, click through every CTA |
+| Path to the first meeting | who takes the meeting and how fast (the form and calendar themselves are scored once, in block 03): every CTA → where it lands → calendar or form → promised response time; does the calendar work | site, click through every CTA |
 | Buyer materials | FAQ, pricing, engagement models, security page, contradictions between pages | site |
 | `?` First call and proposal | only from inside evidence | call |
 
@@ -182,11 +183,11 @@ Score 1–5 = the «Позиціонування» criterion of block 01; the pa
 
 ## Bowtie dashboard: stage mapping
 
-| Stage | Score = mean of |
+| Stage | Score = |
 |---|---|
-| Формування попиту | SEO · AI-видимість · LinkedIn і контент · Події |
-| Захоплення попиту | Аутрич · Заявки з сайту |
-| Продажі | block 04 scored criteria |
+| Формування попиту | weighted mean: webinars · LinkedIn · articles · stands and talks · lead magnets that bring people by themselves |
+| Захоплення попиту | weighted mean: outreach · networking at events · Google commercial queries · AI assistants · catalogs · the door (form, calendar) |
+| Продажі | mean of block 04 scored criteria |
 | Утримання · Відгуки · Розширення | the three block 05 criteria, one stage each |
 | Foundation tiles | 01 strategy criteria + Value Proposition (points ÷ 4 × 5) · 02 team · 06 processes |
 
@@ -196,4 +197,16 @@ Rules (21.12.2026):
 - «Події» counts in Формування попиту only with a stand or a talk. Attending without either = networking with buyers already in market → scored under Захоплення попиту as «нетворкінг на виставках».
 - An on-site popup offer is capture, not a formation lead magnet; a formation lead magnet brings people by itself (checklist, calculator, report).
 - Content with ≈0 organic traffic scores at most 2.
-- A channel with no named person running it scores at most 2, note «немає людини».
+- A channel with no named person running it scores at most 2, note «немає людини». Outreach that nobody runs = 1.
+- No dedicated salesperson (the founder or delivery sells) = every sales criterion ≤ 2, so the stage is ≤ 40%.
+- Check before showing: an open vacancy for a lead-gen person, a salesperson or an account manager with nobody in the role = the matching stage is red.
+
+### Channel weights (22.12.2026)
+
+Score 1–5 = how well the channel works now. Weight ×1–×3 = how many leads it can bring on this company's market.
+Stage and block 03 = Σ(score × weight) ÷ Σ(weights). A small channel gets a low weight, never a lower score.
+
+- Small market where buyers can be listed by name: outreach ×3 · webinars ×3 · networking ×2 · LinkedIn ×2 · Google, AI, catalogs, door, articles ×1.
+- A market with real search demand: raise Google and AI.
+- Block 03 on the page carries a table «Стеля каналу»: channel · score · weight · why this weight. Under it the Google ceiling = buyer queries a month × 20% × 2%, labelled as a model.
+- The weights are expert judgement, say so next to the table. Market size not counted = «?», never invented.
